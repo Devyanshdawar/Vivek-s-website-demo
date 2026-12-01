@@ -1,17 +1,17 @@
 {
   "brand": {
-    "name": "Vivek Picturesque",
-    "scriptWord": "Vivek",
-    "capsWord": "PICTURESQUE",
+    "name": "Atelier Demo Studio",
+    "scriptWord": "Atelier",
+    "capsWord": "DEMO STUDIO",
     "tagline": "Illuminating emotions, brightening memories.",
-    "city": "[city]",
+    "city": "[Demo City]",
     "country": "India",
-    "instagramHandle": "@vivek_picturesque",
-    "instagramUrl": "https://www.instagram.com/vivek_picturesque/",
-    "whatsappNumberRaw": "918077622679",
-    "whatsappDisplay": "+91 80776 22679",
-    "email": "[email@vivekpicturesque.com]",
-    "logoImageSrc": "/assets/logo/vivek-logo.svg",
+    "instagramHandle": "@demo_studio",
+    "instagramUrl": "https://instagram.com",
+    "whatsappNumberRaw": "910000000000",
+    "whatsappDisplay": "+91 00000 00000",
+    "email": "hello@demo-studio.example",
+    "logoImageSrc": "/assets/logo/studio-logo.svg",
     "useCustomLogoImage": true,
     "services": [
       "Cinematic Wedding Films",
@@ -19,18 +19,18 @@
       "Pre-Wedding Shoots",
       "Highlight Reels"
     ],
-    "servicesConfirmNote": "[Confirm final service list]"
+    "servicesConfirmNote": "[Demo Service List]"
   },
   "seo": {
     "siteUrl": "https://[your-domain.com]",
-    "title": "Vivek Picturesque | Cinematic Wedding Photographer & Filmmaker in [city]",
-    "description": "Illuminating emotions, brightening memories. Cinematic wedding films, editorial wedding photography, pre-wedding shoots, and highlight reels by Vivek Picturesque in [city] and destination venues.",
+    "title": "Atelier Demo Studio | Cinematic Wedding Photographer & Filmmaker in [Demo City]",
+    "description": "Illuminating emotions, brightening memories. Demo portfolio template for cinematic wedding films, editorial wedding photography, pre-wedding shoots, and highlight reels.",
     "keywords": [
-      "cinematic wedding photographer in [city]",
-      "wedding films [city]",
-      "pre-wedding shoot [city]",
+      "cinematic wedding photographer demo",
+      "wedding films portfolio template",
+      "pre-wedding photography demo",
       "candid wedding photography",
-      "Vivek Picturesque"
+      "Atelier Demo Studio"
     ],
     "ogImage": "/assets/photos/og-cover.svg"
   },
@@ -58,7 +58,7 @@
     ]
   },
   "hero": {
-    "eyebrow": "Cinematic Wedding Films & Photography · [city]",
+    "eyebrow": "Cinematic Wedding Films & Photography · [Demo City]",
     "headlineLines": [
       "Illuminating emotions,",
       "brightening memories."
@@ -69,7 +69,7 @@
     "photo": {
       "id": "hero-main",
       "src": "/assets/photos/hero-01.svg",
-      "alt": "Editorial wedding frame by Vivek Picturesque — golden-hour bridal portrait placeholder",
+      "alt": "Editorial wedding frame demo — golden-hour bridal portrait placeholder",
       "width": 1600,
       "height": 1067,
       "caption": "Framed in warm afternoon light"
@@ -88,24 +88,24 @@
   "stats": [
     {
       "id": "couples",
-      "value": null,
+      "value": 120,
       "placeholderDisplay": "[__]",
       "suffix": "+",
-      "label": "Couples Celebrated"
+      "label": "Couples Celebrated (Demo)"
     },
     {
       "id": "weddings",
-      "value": null,
+      "value": 180,
       "placeholderDisplay": "[__]",
       "suffix": "+",
-      "label": "Weddings & Pre-Weddings"
+      "label": "Weddings & Pre-Weddings (Demo)"
     },
     {
       "id": "years",
-      "value": null,
+      "value": 7,
       "placeholderDisplay": "[__]",
       "suffix": " Yrs",
-      "label": "Filming & Storytelling"
+      "label": "Filming & Storytelling (Demo)"
     }
   ],
   "storyCollage": {
@@ -117,20 +117,20 @@
       {
         "id": "collage-1",
         "src": "/assets/photos/collage-01.svg",
-        "alt": "Bridal morning portrait bathed in soft courtyard light — Vivek Picturesque placeholder",
+        "alt": "Bridal morning portrait bathed in soft courtyard light — demo placeholder",
         "width": 900,
         "height": 1200,
         "frameStyle": "polaroid",
         "captionLines": [
           "01 · Morning stillness",
-          "Jasmine in the hair, quiet breath before the baraat."
+          "Jasmine in the hair, quiet breath before the procession."
         ],
         "rotateDeg": -2.5
       },
       {
         "id": "collage-2",
         "src": "/assets/photos/collage-02.svg",
-        "alt": "Pre-wedding silhouette at dusk — Vivek Picturesque placeholder",
+        "alt": "Pre-wedding silhouette at dusk — demo placeholder",
         "width": 1200,
         "height": 900,
         "frameStyle": "linen",
@@ -143,20 +143,20 @@
       {
         "id": "collage-3",
         "src": "/assets/photos/collage-03.svg",
-        "alt": "Jaimala laughter and marigold shower — Vivek Picturesque placeholder",
+        "alt": "Jaimala laughter and marigold shower — demo placeholder",
         "width": 900,
         "height": 1125,
         "frameStyle": "arch",
         "captionLines": [
           "03 · Marigold & mirth",
-          "A glance across the varmala that says everything."
+          "A glance across the garlands that says everything."
         ],
         "rotateDeg": -1.2
       },
       {
         "id": "collage-4",
         "src": "/assets/photos/collage-04.svg",
-        "alt": "Pheras and sacred fire glow — Vivek Picturesque placeholder",
+        "alt": "Sacred fire glow — demo placeholder",
         "width": 1000,
         "height": 1000,
         "frameStyle": "stamp",
@@ -184,91 +184,91 @@
         "id": "gal-1",
         "category": "Wedding",
         "src": "/assets/photos/gallery-wed-01.svg",
-        "alt": "Wedding mandap frame at sunset in [city] — placeholder",
+        "alt": "Wedding mandap frame at sunset — demo placeholder",
         "width": 900,
         "height": 1200,
-        "caption": "Under the sunset mandap — [Couple Name]",
-        "location": "[Venue / City]"
+        "caption": "Under the sunset mandap — Couple 01 (Demo)",
+        "location": "[Venue / Demo City]"
       },
       {
         "id": "gal-2",
         "category": "Pre-Wedding",
         "src": "/assets/photos/gallery-pw-01.svg",
-        "alt": "Pre-wedding heritage steps portrait — placeholder",
+        "alt": "Pre-wedding heritage steps portrait — demo placeholder",
         "width": 900,
         "height": 1200,
-        "caption": "Sandstone whispers at dawn — Agrima & Mayank",
-        "location": "[Location]"
+        "caption": "Sandstone whispers at dawn — Couple 01 (Demo)",
+        "location": "[Demo Location]"
       },
       {
         "id": "gal-3",
         "category": "Portraits",
         "src": "/assets/photos/gallery-por-01.svg",
-        "alt": "Intimate bridal portrait with veil and gold embroidery — placeholder",
+        "alt": "Intimate bridal portrait with veil and gold embroidery — demo placeholder",
         "width": 900,
         "height": 1200,
         "caption": "Velvet maroon & heirloom zari",
-        "location": "[city]"
+        "location": "[Demo City]"
       },
       {
         "id": "gal-4",
         "category": "Pre-Wedding",
         "src": "/assets/photos/gallery-pw-02.svg",
-        "alt": "Wide cinematic pre-wedding frame in open landscape — placeholder",
+        "alt": "Wide cinematic pre-wedding frame in open landscape — demo placeholder",
         "width": 1200,
         "height": 850,
         "caption": "Open skies, golden wind",
-        "location": "[Location]"
+        "location": "[Demo Location]"
       },
       {
         "id": "gal-5",
         "category": "Wedding",
         "src": "/assets/photos/gallery-wed-02.svg",
-        "alt": "Haldi celebration candid laughter — placeholder",
+        "alt": "Morning celebration candid laughter — demo placeholder",
         "width": 1200,
         "height": 900,
         "caption": "Turmeric, sunlight & unscripted joy",
-        "location": "[Venue / City]"
+        "location": "[Venue / Demo City]"
       },
       {
         "id": "gal-6",
         "category": "Reels",
         "src": "/assets/photos/gallery-reel-01.svg",
-        "alt": "Vertical wedding reel still 9:16 — placeholder",
+        "alt": "Vertical wedding reel still 9:16 — demo placeholder",
         "width": 900,
         "height": 1600,
         "caption": "Highlight Reel Cut · 60s Vertical Edit",
-        "location": "@vivek_picturesque"
+        "location": "@demo_studio"
       },
       {
         "id": "gal-7",
         "category": "Portraits",
         "src": "/assets/photos/gallery-por-02.svg",
-        "alt": "Groom getting ready portrait near window light — placeholder",
+        "alt": "Groom getting ready portrait near window light — demo placeholder",
         "width": 900,
         "height": 1125,
         "caption": "Quiet poise before the procession",
-        "location": "[city]"
+        "location": "[Demo City]"
       },
       {
         "id": "gal-8",
         "category": "Wedding",
         "src": "/assets/photos/gallery-wed-03.svg",
-        "alt": "Evening sangeet first dance under warm fairy lights — placeholder",
+        "alt": "Evening sangeet first dance under warm fairy lights — demo placeholder",
         "width": 900,
         "height": 1125,
         "caption": "Sangeet night under amber lights",
-        "location": "[Venue / City]"
+        "location": "[Venue / Demo City]"
       },
       {
         "id": "gal-9",
         "category": "Reels",
         "src": "/assets/photos/gallery-reel-02.svg",
-        "alt": "Pre-wedding highlight reel cover still — placeholder",
+        "alt": "Pre-wedding highlight reel cover still — demo placeholder",
         "width": 900,
         "height": 1600,
         "caption": "Pre-Wedding Reel · Rhythm & Breath",
-        "location": "@vivek_picturesque"
+        "location": "@demo_studio"
       }
     ]
   },
@@ -279,39 +279,39 @@
     "items": [
       {
         "id": "film-1",
-        "title": "Agrima & Mayank — The Wedding Film",
-        "couple": "Agrima & Mayank",
-        "location": "[Venue, City]",
+        "title": "Couple Story 01 — The Wedding Film (Demo)",
+        "couple": "Couple Story 01",
+        "location": "[Venue, Demo City]",
         "duration": "[04:15]",
         "category": "Wedding Film",
         "posterSrc": "/assets/photos/film-poster-01.svg",
-        "posterAlt": "Film poster for Agrima & Mayank — Vivek Picturesque placeholder",
+        "posterAlt": "Film poster for Couple Story 01 — demo placeholder",
         "embedType": "placeholder",
         "embedUrl": "[YOUTUBE_OR_INSTAGRAM_EMBED_URL_1]",
         "note": "Paste your YouTube embed URL (https://www.youtube.com/embed/VIDEO_ID) or Instagram reel embed URL in siteConfig.json."
       },
       {
         "id": "film-2",
-        "title": "[Couple Name 2] — Pre-Wedding Teaser",
-        "couple": "[Couple Name 2]",
-        "location": "[Location, City]",
+        "title": "Couple Story 02 — Pre-Wedding Teaser (Demo)",
+        "couple": "Couple Story 02",
+        "location": "[Location, Demo City]",
         "duration": "[02:30]",
         "category": "Pre-Wedding Film",
         "posterSrc": "/assets/photos/film-poster-02.svg",
-        "posterAlt": "Film poster for Couple 2 pre-wedding teaser — placeholder",
+        "posterAlt": "Film poster for Couple Story 02 pre-wedding teaser — demo placeholder",
         "embedType": "placeholder",
         "embedUrl": "[YOUTUBE_OR_INSTAGRAM_EMBED_URL_2]",
         "note": "Paste your YouTube or Instagram embed URL in siteConfig.json."
       },
       {
         "id": "film-3",
-        "title": "[Couple Name 3] — Two-Day Celebration",
-        "couple": "[Couple Name 3]",
-        "location": "[Destination / City]",
+        "title": "Couple Story 03 — Two-Day Celebration (Demo)",
+        "couple": "Couple Story 03",
+        "location": "[Destination / Demo City]",
         "duration": "[05:40]",
         "category": "Highlight Film",
         "posterSrc": "/assets/photos/film-poster-03.svg",
-        "posterAlt": "Film poster for Couple 3 celebration — placeholder",
+        "posterAlt": "Film poster for Couple Story 03 celebration — demo placeholder",
         "embedType": "placeholder",
         "embedUrl": "[YOUTUBE_OR_INSTAGRAM_EMBED_URL_3]",
         "note": "Paste your YouTube or Instagram embed URL in siteConfig.json."
@@ -321,80 +321,80 @@
   "loveStories": {
     "eyebrow": "Full Case Studies",
     "heading": "Love Stories",
-    "intro": "Scroll through our featured multi-day stories—or open any couple's chapter for the full gallery, story notes, and film.",
+    "intro": "Scroll through our featured multi-day demo stories—or open any couple's chapter for the full gallery, story notes, and film.",
     "items": [
       {
-        "slug": "agrima-and-mayank",
-        "title": "Agrima & Mayank",
+        "slug": "couple-story-one",
+        "title": "Couple Story 01 (Demo)",
         "subtitle": "Warm sandstone mornings, marigold courtyards, and unhurried vows.",
         "date": "[Season / Year]",
-        "location": "[Venue, City]",
+        "location": "[Venue, Demo City]",
         "services": [
           "Wedding Photography",
           "Cinematic Wedding Film",
           "Highlight Reels"
         ],
-        "coverSrc": "/assets/photos/story-agrima-mayank-cover.svg",
-        "coverAlt": "Agrima and Mayank wedding story cover — placeholder",
-        "excerpt": "An intimate celebration stitched together by handwritten notes, afternoon chai with grandparents, and a twilight jaimala.",
+        "coverSrc": "/assets/photos/story-couple-1-cover.svg",
+        "coverAlt": "Couple Story 01 wedding cover — demo placeholder",
+        "excerpt": "An intimate demo celebration stitched together by handwritten notes, afternoon tea with family, and a twilight ceremony.",
         "poeticQuote": "“Where the noise faded into warm lantern light, they simply looked at each other and exhaled.”",
         "storyParagraphs": [
-          "[Replace with 2–3 authentic paragraphs about Agrima & Mayank's celebration: how they met, the light on their wedding morning, and the mood of the ceremony.]",
-          "From quiet preparations in a sunlit room to the rush of rose petals during the pheras, every frame was composed to feel tactile and unhurried—warm creams, deep maroon silk, and genuine laughter."
+          "[Demo Story 01: Replace with 2–3 authentic paragraphs about the couple's celebration, the light on their wedding morning, and the mood of the ceremony.]",
+          "From quiet preparations in a sunlit room to the rush of rose petals during the ceremony, every frame is composed to feel tactile and unhurried—warm creams, deep maroon silk, and genuine laughter."
         ],
         "filmPosterSrc": "/assets/photos/film-poster-01.svg",
         "filmEmbedUrl": "[YOUTUBE_OR_INSTAGRAM_EMBED_URL_1]",
         "gallery": [
           {
-            "id": "am-1",
-            "src": "/assets/photos/story-agrima-mayank-01.svg",
-            "alt": "Agrima & Mayank morning portrait — placeholder",
+            "id": "c1-1",
+            "src": "/assets/photos/story-couple-1-01.svg",
+            "alt": "Couple Story 01 morning portrait — demo placeholder",
             "width": 900,
             "height": 1200,
             "caption": "Morning calm before the festivities"
           },
           {
-            "id": "am-2",
-            "src": "/assets/photos/story-agrima-mayank-02.svg",
-            "alt": "Agrima & Mayank haldi laughter — placeholder",
+            "id": "c1-2",
+            "src": "/assets/photos/story-couple-1-02.svg",
+            "alt": "Couple Story 01 courtyard laughter — demo placeholder",
             "width": 1200,
             "height": 850,
             "caption": "Courtyard laughter in morning sun"
           },
           {
-            "id": "am-3",
-            "src": "/assets/photos/story-agrima-mayank-03.svg",
-            "alt": "Agrima & Mayank varmala exchange — placeholder",
+            "id": "c1-3",
+            "src": "/assets/photos/story-couple-1-03.svg",
+            "alt": "Couple Story 01 garland exchange — demo placeholder",
             "width": 900,
             "height": 1125,
             "caption": "Dusk garlands and applause"
           },
           {
-            "id": "am-4",
-            "src": "/assets/photos/story-agrima-mayank-04.svg",
-            "alt": "Agrima & Mayank sacred fire portrait — placeholder",
+            "id": "c1-4",
+            "src": "/assets/photos/story-couple-1-04.svg",
+            "alt": "Couple Story 01 ceremony portrait — demo placeholder",
             "width": 1200,
             "height": 900,
-            "caption": "Pheras beneath the canopy"
+            "caption": "Vows beneath the canopy"
           }
         ]
       },
       {
         "slug": "couple-story-two",
-        "title": "[Couple Name 2]",
-        "subtitle": "[A poetic one-line memory from their pre-wedding or wedding day.]",
+        "title": "Couple Story 02 (Demo)",
+        "subtitle": "A poetic pre-wedding and heritage courtyard celebration in warm dusk tones.",
         "date": "[Month / Year]",
-        "location": "[Venue, City]",
+        "location": "[Venue, Demo City]",
         "services": [
           "Pre-Wedding Shoot",
           "Wedding Photography"
         ],
         "coverSrc": "/assets/photos/story-couple-2-cover.svg",
-        "coverAlt": "Couple 2 wedding story cover — placeholder",
-        "excerpt": "[Short 2-line summary describing the palette, setting, and emotional heartbeat of this celebration.]",
-        "poeticQuote": "“[Replace with a short line from their story or vows.]”",
+        "coverAlt": "Couple Story 02 wedding cover — demo placeholder",
+        "excerpt": "[Demo Story 02: Short 2-line summary describing the palette, setting, and emotional heartbeat of this celebration.]",
+        "poeticQuote": "“[Replace with a short line from the couple's story or vows.]”",
         "storyParagraphs": [
-          "[Replace with the story of Couple 2—location details, wardrobe tones, and candid moments that defined the day.]"
+          "[Replace with the story for Couple 02—location details, wardrobe tones, and candid moments that defined the day.]"
         ],
         "filmPosterSrc": "/assets/photos/film-poster-02.svg",
         "filmEmbedUrl": "[YOUTUBE_OR_INSTAGRAM_EMBED_URL_2]",
@@ -402,46 +402,46 @@
           {
             "id": "c2-1",
             "src": "/assets/photos/story-couple-2-01.svg",
-            "alt": "Couple 2 frame 1 — placeholder",
+            "alt": "Couple Story 02 frame 1 — demo placeholder",
             "width": 900,
             "height": 1200,
-            "caption": "[Caption 1]"
+            "caption": "[Demo Caption 01]"
           },
           {
             "id": "c2-2",
             "src": "/assets/photos/story-couple-2-02.svg",
-            "alt": "Couple 2 frame 2 — placeholder",
+            "alt": "Couple Story 02 frame 2 — demo placeholder",
             "width": 1200,
             "height": 900,
-            "caption": "[Caption 2]"
+            "caption": "[Demo Caption 02]"
           },
           {
             "id": "c2-3",
             "src": "/assets/photos/story-couple-2-03.svg",
-            "alt": "Couple 2 frame 3 — placeholder",
+            "alt": "Couple Story 02 frame 3 — demo placeholder",
             "width": 900,
             "height": 1125,
-            "caption": "[Caption 3]"
+            "caption": "[Demo Caption 03]"
           }
         ]
       },
       {
         "slug": "couple-story-three",
-        "title": "[Couple Name 3]",
-        "subtitle": "[Intimate hillside celebration wrapped in mist and candlelight.]",
+        "title": "Couple Story 03 (Demo)",
+        "subtitle": "Intimate hillside celebration wrapped in mist and candlelight.",
         "date": "[Month / Year]",
-        "location": "[Destination / City]",
+        "location": "[Destination / Demo City]",
         "services": [
           "Cinematic Wedding Films",
           "Wedding Photography",
           "Highlight Reels"
         ],
         "coverSrc": "/assets/photos/story-couple-3-cover.svg",
-        "coverAlt": "Couple 3 destination wedding cover — placeholder",
-        "excerpt": "[Short editorial summary for Couple 3—ideal for destination wedding SEO and shareable links.]",
-        "poeticQuote": "“[Replace with a real quote or caption from this wedding.]”",
+        "coverAlt": "Couple Story 03 destination wedding cover — demo placeholder",
+        "excerpt": "[Demo Story 03: Short editorial summary ideal for destination wedding showcase pages.]",
+        "poeticQuote": "“[Replace with a real quote or caption from this celebration.]”",
         "storyParagraphs": [
-          "[Replace with the story of Couple 3—how the venue and light shaped the film and photographs.]"
+          "[Replace with the story for Couple 03—how the venue and light shaped the film and photographs.]"
         ],
         "filmPosterSrc": "/assets/photos/film-poster-03.svg",
         "filmEmbedUrl": "[YOUTUBE_OR_INSTAGRAM_EMBED_URL_3]",
@@ -449,26 +449,26 @@
           {
             "id": "c3-1",
             "src": "/assets/photos/story-couple-3-01.svg",
-            "alt": "Couple 3 frame 1 — placeholder",
+            "alt": "Couple Story 03 frame 1 — demo placeholder",
             "width": 900,
             "height": 1200,
-            "caption": "[Caption 1]"
+            "caption": "[Demo Caption 01]"
           },
           {
             "id": "c3-2",
             "src": "/assets/photos/story-couple-3-02.svg",
-            "alt": "Couple 3 frame 2 — placeholder",
+            "alt": "Couple Story 03 frame 2 — demo placeholder",
             "width": 1200,
             "height": 900,
-            "caption": "[Caption 2]"
+            "caption": "[Demo Caption 02]"
           },
           {
             "id": "c3-3",
             "src": "/assets/photos/story-couple-3-03.svg",
-            "alt": "Couple 3 frame 3 — placeholder",
+            "alt": "Couple Story 03 frame 3 — demo placeholder",
             "width": 900,
             "height": 1125,
-            "caption": "[Caption 3]"
+            "caption": "[Demo Caption 03]"
           }
         ]
       }
@@ -477,7 +477,7 @@
   "packages": {
     "eyebrow": "Investment",
     "heading": "Collections & Experiences",
-    "intro": "Thoughtfully structured collections for intimate gatherings and multi-day weddings. Every package can be tailored to your rituals and timeline.",
+    "intro": "Thoughtfully structured demo collections for intimate gatherings and multi-day weddings. Every package can be tailored to your rituals and timeline.",
     "tiers": [
       {
         "id": "tier-intimate",
@@ -538,7 +538,7 @@
           "Full multi-camera cinema & photography team",
           "Complimentary [Pre-Wedding Shoot / Save-the-Date Reel]",
           "Archival keepsake box + bespoke fine-art album",
-          "Priority sneak-peek edits for Instagram & family"
+          "Priority sneak-peek edits for social sharing & family"
         ],
         "addOns": [
           "Super-8 / vintage film roll add-on",
@@ -549,9 +549,9 @@
       }
     ],
     "destinationCard": {
-      "eyebrow": "Beyond [city]",
+      "eyebrow": "Beyond [Demo City]",
       "title": "Destination Weddings & Bespoke Quotes",
-      "description": "Planning a palace wedding in Udaipur, a hillside ceremony, or an intimate coastal gathering? Tell us your dates and venues and we will build a tailored crew and travel proposal within 24 hours.",
+      "description": "Planning a palace wedding, a hillside ceremony, or an intimate coastal gathering? Tell us your dates and venues and we will build a tailored crew and travel proposal within 24 hours.",
       "inclusions": [
         "Custom multi-day crew sizing",
         "Transparent travel & stay breakdown",
@@ -593,52 +593,52 @@
   },
   "about": {
     "eyebrow": "Meet the Storyteller",
-    "heading": "Behind the lens at Vivek Picturesque.",
-    "name": "Vivek [Last Name]",
+    "heading": "Behind the lens at Atelier Demo Studio.",
+    "name": "Lead Photographer (Demo)",
     "role": "Founder, Lead Photographer & Filmmaker",
     "portrait": {
-      "id": "vivek-portrait",
-      "src": "/assets/photos/vivek-portrait.svg",
-      "alt": "Portrait of Vivek, founder of Vivek Picturesque — placeholder",
+      "id": "founder-portrait",
+      "src": "/assets/photos/founder-portrait.svg",
+      "alt": "Portrait of studio founder — demo placeholder",
       "width": 900,
       "height": 1125,
-      "caption": "Based in [city] · Available across India & worldwide"
+      "caption": "Based in [Demo City] · Available across India & worldwide"
     },
     "paragraphs": [
-      "I started Vivek Picturesque out of a quiet obsession with how light settles on familiar faces during big family milestones—a mother adjusting a veil, two friends laughing in the corner, or the hush right before pheras begin.",
-      "[Replace with Vivek's personal origin story: how you began filming/photographing, your background, and what draws you to Indian weddings and intimate couple stories.]",
+      "We started this studio out of a quiet obsession with how light settles on familiar faces during big family milestones—a mother adjusting a veil, two friends laughing in the corner, or the hush right before ceremonies begin.",
+      "[Demo Bio: Replace with your personal origin story—how you began filming and photographing, your background, and what draws you to intimate couple stories.]",
       "With [__] years behind the camera, our promise remains simple: warm, honest frames and unhurried cinema that still feels true decades from now."
     ],
     "signatureQuote": "“Illuminating emotions, brightening memories — one honest frame at a time.”",
-    "experienceNote": "[__] Years Experience · Based in [city]"
+    "experienceNote": "[__] Years Experience · Based in [Demo City]"
   },
   "testimonials": {
     "eyebrow": "Kind Words",
     "heading": "Notes from our couples.",
-    "note": "Placeholder slots below — replace only with verified words from real couples.",
+    "note": "Demo placeholder slots below — replace with verified words from real clients.",
     "items": [
       {
         "id": "test-1",
-        "couple": "[Couple Name 1 — Placeholder]",
+        "couple": "[Demo Couple 01 — Placeholder]",
         "eventType": "[Wedding Photography & Film]",
-        "location": "[City]",
-        "quote": "[Placeholder: Add real client quote once received. Do not publish invented testimonials.]",
+        "location": "[Demo City]",
+        "quote": "[Placeholder: Replace with real client feedback once received.]",
         "isPlaceholder": true
       },
       {
         "id": "test-2",
-        "couple": "[Couple Name 2 — Placeholder]",
+        "couple": "[Demo Couple 02 — Placeholder]",
         "eventType": "[Pre-Wedding + Wedding]",
-        "location": "[City]",
-        "quote": "[Placeholder: Add real client quote once received via WhatsApp or Google Reviews.]",
+        "location": "[Demo City]",
+        "quote": "[Placeholder: Replace with real client feedback from WhatsApp or Google Reviews.]",
         "isPlaceholder": true
       },
       {
         "id": "test-3",
-        "couple": "[Couple Name 3 — Placeholder]",
+        "couple": "[Demo Couple 03 — Placeholder]",
         "eventType": "[Cinematic Wedding Film]",
-        "location": "[City]",
-        "quote": "[Placeholder: Add real client quote once received.]",
+        "location": "[Demo City]",
+        "quote": "[Placeholder: Replace with real client feedback once received.]",
         "isPlaceholder": true
       }
     ]
@@ -654,8 +654,8 @@
       },
       {
         "id": "faq-travel",
-        "question": "Do you travel outside [city] and how are travel charges handled?",
-        "answer": "Yes—we love destination and outstation weddings across India and abroad. For events outside [city], flights/train travel and clean accommodation for the crew are arranged or billed at actuals."
+        "question": "Do you travel outside [Demo City] and how are travel charges handled?",
+        "answer": "Yes—we travel for destination and outstation weddings across India and abroad. For events outside [Demo City], flights/train travel and accommodation for the crew are arranged or billed at actuals."
       },
       {
         "id": "faq-delivery",
@@ -678,55 +678,55 @@
     "eyebrow": "Reserve Your Dates",
     "heading": "Tell us what you are planning.",
     "intro": "Most couples hear back within a few hours. Prefer chatting directly? Tap WhatsApp and your details are pre-filled.",
-    "whatsappDefaultPrefill": "Hi Vivek, I saw your work and want to enquire about a [shoot type] on [date]."
+    "whatsappDefaultPrefill": "Hi Atelier Demo Studio, I saw your work and want to enquire about a [shoot type] on [date]."
   },
   "instagramStrip": {
     "eyebrow": "From the Journal",
     "heading": "Recently on Instagram",
-    "handle": "@vivek_picturesque",
-    "ctaLabel": "Follow @vivek_picturesque",
+    "handle": "@demo_studio",
+    "ctaLabel": "Follow @demo_studio",
     "tiles": [
       {
         "id": "ig-1",
         "src": "/assets/photos/ig-01.svg",
-        "alt": "Instagram highlight 1 — Vivek Picturesque placeholder",
+        "alt": "Instagram highlight 1 — demo placeholder",
         "caption": "Morning light & silk folds",
-        "href": "https://www.instagram.com/vivek_picturesque/"
+        "href": "https://instagram.com"
       },
       {
         "id": "ig-2",
         "src": "/assets/photos/ig-02.svg",
-        "alt": "Instagram highlight 2 — Vivek Picturesque placeholder",
-        "caption": "Quiet hands before pheras",
-        "href": "https://www.instagram.com/vivek_picturesque/"
+        "alt": "Instagram highlight 2 — demo placeholder",
+        "caption": "Quiet hands before vows",
+        "href": "https://instagram.com"
       },
       {
         "id": "ig-3",
         "src": "/assets/photos/ig-03.svg",
-        "alt": "Instagram highlight 3 — Vivek Picturesque placeholder",
-        "caption": "Pre-wedding dusk in [city]",
-        "href": "https://www.instagram.com/vivek_picturesque/"
+        "alt": "Instagram highlight 3 — demo placeholder",
+        "caption": "Pre-wedding dusk in [Demo City]",
+        "href": "https://instagram.com"
       },
       {
         "id": "ig-4",
         "src": "/assets/photos/ig-04.svg",
-        "alt": "Instagram highlight 4 — Vivek Picturesque placeholder",
-        "caption": "Sangeet sparks & laughter",
-        "href": "https://www.instagram.com/vivek_picturesque/"
+        "alt": "Instagram highlight 4 — demo placeholder",
+        "caption": "Evening sparks & laughter",
+        "href": "https://instagram.com"
       },
       {
         "id": "ig-5",
         "src": "/assets/photos/ig-05.svg",
-        "alt": "Instagram highlight 5 — Vivek Picturesque placeholder",
-        "caption": "60s Reel · Agrima & Mayank",
-        "href": "https://www.instagram.com/vivek_picturesque/"
+        "alt": "Instagram highlight 5 — demo placeholder",
+        "caption": "60s Reel · Couple Story 01",
+        "href": "https://instagram.com"
       },
       {
         "id": "ig-6",
         "src": "/assets/photos/ig-06.svg",
-        "alt": "Instagram highlight 6 — Vivek Picturesque placeholder",
+        "alt": "Instagram highlight 6 — demo placeholder",
         "caption": "Heirloom album spreads",
-        "href": "https://www.instagram.com/vivek_picturesque/"
+        "href": "https://instagram.com"
       }
     ]
   }

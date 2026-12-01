@@ -39,10 +39,10 @@ export function TestimonialsAndFaqSection() {
             {testimonials.items.map((item) => (
               <blockquote
                 key={item.id}
-                className={`flex flex-col justify-between rounded-sm p-6 shadow-xs ring-1 ${
+                className={`flex flex-col justify-between rounded-sm p-6 shadow-xs ${
                   item.isPlaceholder
-                    ? "border-dashed bg-cream-card/75 ring-ink/20"
-                    : "bg-cream-card ring-ink/10"
+                    ? "border border-dashed border-ink/25 bg-cream-card/75"
+                    : "bg-cream-card ring-1 ring-ink/10"
                 }`}
               >
                 <div>

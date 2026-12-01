@@ -17,6 +17,6 @@
       <circle cx="640" cy="292.8333333333333" r="101" fill="#B89352" opacity="0.18"/>
     
   <text x="640" y="346" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="4" fill="#5B1A24" opacity="0.72">FILM 01 · POSTER</text>
-  <text x="640" y="377" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="26" fill="#1A1412" opacity="0.86">Agrima & Mayank</text>
-  <text x="640" y="674" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.5" fill="#1A1412" opacity="0.48">Replace with /assets/photos/film-poster-01.webp</text>
+  <text x="640" y="377" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="26" fill="#1A1412" opacity="0.86">Couple Story 01 (Demo)</text>
+  <text x="640" y="674" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.5" fill="#1A1412" opacity="0.48">Demo plate · /assets/photos/film-poster-01.webp</text>
 </svg>

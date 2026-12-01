@@ -18,5 +18,5 @@
     
   <text x="500" y="480" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" letter-spacing="4" fill="#431119" opacity="0.72">COLLAGE · PLATE 04</text>
   <text x="500" y="523" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="36" fill="#1A1412" opacity="0.86">Around the Sacred Fire</text>
-  <text x="500" y="954" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#1A1412" opacity="0.48">Replace with /assets/photos/collage-04.webp</text>
+  <text x="500" y="954" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#1A1412" opacity="0.48">Demo plate · /assets/photos/collage-04.webp</text>
 </svg>

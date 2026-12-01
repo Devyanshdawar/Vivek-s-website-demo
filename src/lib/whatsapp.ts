@@ -16,7 +16,7 @@ export function buildWhatsAppUrl(params?: {
 
   const shootType = params?.shootType || "[shoot type]";
   const date = params?.date || "[date]";
-  const message = `Hi Vivek, I saw your work and want to enquire about a ${shootType} on ${date}.`;
+  const message = `Hi ${siteConfig.brand.name}, I saw your work and want to enquire about a ${shootType} on ${date}.`;
 
   return `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
 }

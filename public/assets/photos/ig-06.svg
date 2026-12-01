@@ -16,7 +16,7 @@
       <circle cx="450" cy="509" r="198" fill="#B89352" opacity="0.20"/>
       <circle cx="450" cy="509" r="252" fill="none" stroke="#1F3B2C" stroke-width="1.2" stroke-dasharray="4 6" opacity="0.30"/>
     
-  <text x="450" y="545" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="4" fill="#1F3B2C" opacity="0.72">@VIVEK_PICTURESQUE</text>
+  <text x="450" y="545" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="4" fill="#1F3B2C" opacity="0.72">@DEMO_STUDIO</text>
   <text x="450" y="584" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="32" fill="#1A1412" opacity="0.86">06 · Heirloom Spreads</text>
-  <text x="450" y="1079" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#1A1412" opacity="0.48">Replace with /assets/photos/ig-06.webp</text>
+  <text x="450" y="1079" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#1A1412" opacity="0.48">Demo plate · /assets/photos/ig-06.webp</text>
 </svg>

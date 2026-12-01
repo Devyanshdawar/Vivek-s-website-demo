@@ -17,11 +17,11 @@ export function HeroSection() {
   const { reducedMotion } = useMotionCapabilities();
   const { scrollTo } = useSmoothScroll();
   const sectionRef = useRef<HTMLElement>(null);
-  const wordsRef = useRef<HTMLSpanElement[]>([]);
 
   useEffect(() => {
-    if (reducedMotion) return;
-    const words = wordsRef.current.filter(Boolean);
+    if (reducedMotion || !sectionRef.current) return;
+    const words =
+      sectionRef.current.querySelectorAll<HTMLElement>("[data-hero-word]");
     if (words.length === 0) return;
 
     const ctx = gsap.context(() => {
@@ -42,9 +42,6 @@ export function HeroSection() {
     return () => ctx.revert();
   }, [reducedMotion]);
 
-  // Split headline lines into words for masked slide-up reveal
-  let wordCounter = 0;
-
   return (
     <section
       ref={sectionRef}
@@ -60,26 +57,21 @@ export function HeroSection() {
           <h1 className="mt-4 font-serif text-4xl leading-[1.06] font-normal tracking-tight text-ink sm:text-5xl lg:text-6xl">
             {hero.headlineLines.map((line, lineIdx) => (
               <span key={lineIdx} className="block">
-                {line.split(" ").map((word, wIdx) => {
-                  const idx = wordCounter++;
-                  return (
+                {line.split(" ").map((word, wIdx) => (
+                  <span
+                    key={`${lineIdx}-${wIdx}`}
+                    className="mr-[0.26em] inline-block overflow-hidden align-bottom"
+                  >
                     <span
-                      key={`${lineIdx}-${wIdx}`}
-                      className="mr-[0.26em] inline-block overflow-hidden align-bottom"
+                      data-hero-word
+                      className={`inline-block will-change-transform ${
+                        lineIdx === 1 ? "italic text-maroon" : ""
+                      }`}
                     >
-                      <span
-                        ref={(el) => {
-                          if (el) wordsRef.current[idx] = el;
-                        }}
-                        className={`inline-block will-change-transform ${
-                          lineIdx === 1 ? "italic text-maroon" : ""
-                        }`}
-                      >
-                        {word}
-                      </span>
+                      {word}
                     </span>
-                  );
-                })}
+                  </span>
+                ))}
               </span>
             ))}
           </h1>
@@ -105,7 +97,10 @@ export function HeroSection() {
               rel="noopener noreferrer"
               className="rounded-full border border-ink/25 bg-cream-card px-6 py-3.5 text-sm font-medium tracking-wide text-ink hover:border-maroon hover:text-maroon"
             >
-              <MessageCircle className="h-4 w-4 text-forest" aria-hidden="true" />
+              <MessageCircle
+                className="h-4 w-4 text-forest"
+                aria-hidden="true"
+              />
               <span>{hero.secondaryCta}</span>
             </MagneticButton>
           </div>

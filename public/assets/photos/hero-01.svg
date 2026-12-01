@@ -16,7 +16,7 @@
       <path d="M576 833 V434.3333333333333 A224 224 0 0 1 1024 434.3333333333333 V833 Z" fill="none" stroke="#5B1A24" stroke-width="1.6" opacity="0.28"/>
       <circle cx="800" cy="434.3333333333333" r="149" fill="#B89352" opacity="0.18"/>
     
-  <text x="800" y="513" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" letter-spacing="4" fill="#5B1A24" opacity="0.72">HERO FILM FRAME</text>
-  <text x="800" y="559" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="38" fill="#1A1412" opacity="0.86">Golden-Hour Bridal & Couple Portrait</text>
-  <text x="800" y="1021" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#1A1412" opacity="0.48">Replace with /assets/photos/hero-01.webp</text>
+  <text x="800" y="513" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" letter-spacing="4" fill="#5B1A24" opacity="0.72">HERO FILM FRAME · DEMO</text>
+  <text x="800" y="559" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="38" fill="#1A1412" opacity="0.86">Golden-Hour Bridal &amp; Couple Portrait</text>
+  <text x="800" y="1021" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#1A1412" opacity="0.48">Demo plate · /assets/photos/hero-01.webp</text>
 </svg>

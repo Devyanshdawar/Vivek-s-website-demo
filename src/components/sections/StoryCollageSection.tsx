@@ -26,7 +26,6 @@ export function StoryCollageSection() {
     const ctx = gsap.context(() => {
       const cards = gsap.utils.toArray<HTMLElement>("[data-collage-card]");
       cards.forEach((card, index) => {
-        // Entrance float
         gsap.fromTo(
           card,
           { y: 36, opacity: 0 },
@@ -43,7 +42,6 @@ export function StoryCollageSection() {
           }
         );
 
-        // Gentle vertical scroll parallax on desktop
         if (isDesktopFinePointer) {
           const shift = index % 2 === 0 ? -24 : 24;
           gsap.to(card, {
@@ -58,7 +56,6 @@ export function StoryCollageSection() {
           });
         }
 
-        // Line-by-line caption fade
         const lines = card.querySelectorAll<HTMLElement>("[data-caption-line]");
         if (lines.length > 0) {
           gsap.fromTo(
@@ -128,14 +125,17 @@ export function StoryCollageSection() {
               <article
                 key={item.id}
                 data-collage-card
-                style={
-                  isDesktopFinePointer && item.rotateDeg
-                    ? { transform: `rotate(${item.rotateDeg}deg)` }
-                    : undefined
-                }
                 className={`${colClasses} will-change-transform`}
               >
-                <div className={`rounded-xs ${frameClasses}`}>
+                {/* Keep static rotation separate from GSAP y-translation */}
+                <div
+                  style={
+                    isDesktopFinePointer && item.rotateDeg
+                      ? { transform: `rotate(${item.rotateDeg}deg)` }
+                      : undefined
+                  }
+                  className={`rounded-xs ${frameClasses}`}
+                >
                   <div
                     className={`relative overflow-hidden ${
                       item.frameStyle === "arch" ? "rounded-t-full" : ""

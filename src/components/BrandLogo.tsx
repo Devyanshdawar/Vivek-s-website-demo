@@ -7,8 +7,8 @@ interface BrandLogoProps {
 }
 
 /**
- * Displays the owner's supplied black-on-white logo file when available,
- * with a crisp typographic fallback matching "Vivek" script over "PICTURESQUE".
+ * Displays the studio's black-on-white logo file when configured,
+ * with a crisp typographic fallback matching script word over tracked caps.
  */
 export function BrandLogo({ className = "", compact = false }: BrandLogoProps) {
   const { logoImageSrc, useCustomLogoImage, name, scriptWord, capsWord } =

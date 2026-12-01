@@ -13,5 +13,5 @@ export function getSafeSiteUrl(): URL {
       // Fallback below
     }
   }
-  return new URL("https://vivekpicturesque.example.com");
+  return new URL("https://demo-studio.example.com");
 }

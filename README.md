@@ -1,6 +1,6 @@
-# Vivek Picturesque — Portfolio & Booking Website
+# Atelier Demo Studio — Wedding Portfolio & Booking Website Template
 
-Editorial, mobile-first portfolio and conversion website for **Vivek Picturesque** (`@vivek_picturesque`), built with Next.js (App Router), TypeScript, Tailwind CSS, GSAP + ScrollTrigger, Lenis smooth scrolling, and Framer Motion.
+Editorial, mobile-first portfolio and conversion website demo for a cinematic wedding films and photography studio, built with Next.js (App Router), TypeScript, Tailwind CSS, GSAP + ScrollTrigger, Lenis smooth scrolling, and Framer Motion.
 
 > **Tagline:** *"Illuminating emotions, brightening memories."*
 
@@ -13,9 +13,7 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
-
-Production check:
+Production build & run:
 
 ```bash
 npm run build
@@ -26,36 +24,36 @@ npm run start
 
 ## Single-File Editing (`src/data/siteConfig.json`)
 
-Every piece of text, pricing, package detail, phone/WhatsApp number, Instagram link, film embed URL, testimonial, FAQ, SEO metadata, and image list lives in **`src/data/siteConfig.json`**. You do not need to touch React components to update content.
+Every piece of text, pricing, package detail, phone/WhatsApp number, social link, film embed URL, testimonial, FAQ, SEO metadata, and image list lives in **`src/data/siteConfig.json`**. You do not need to touch React components to customize the site.
 
 ### 1. Swapping Your Logo
-1. Place your official logo file (`.png`, `.svg`, or `.webp`, black on white) in `public/assets/logo/`, for example `public/assets/logo/vivek-logo.png`.
+1. Place your studio logo file (`.png`, `.svg`, or `.webp`, black on white) in `public/assets/logo/`, for example `public/assets/logo/studio-logo.png`.
 2. In `src/data/siteConfig.json`, update:
    ```json
-   "logoImageSrc": "/assets/logo/vivek-logo.png",
+   "logoImageSrc": "/assets/logo/studio-logo.png",
    "useCustomLogoImage": true
    ```
-   *(The preloader uses an inline SVG stroke-draw version of the handwritten `"Vivek"` signature so it draws cleanly on first visit.)*
+   *(The preloader uses an inline SVG stroke-draw camera crest + script wordmark so it draws cleanly on first visit.)*
 
 ### 2. Swapping Photos (Zero Stock Images)
 1. Export your photos as **WebP** or **AVIF** (recommended max width `1600px` for hero/covers, `1200px` for gallery/collage).
 2. Drop them inside `public/assets/photos/` (served automatically at `/assets/photos/...`).
-3. Update the matching `"src"`, `"width"`, `"height"`, and `"alt"` entries in `src/data/siteConfig.json`.
-   - Hero photo: `hero.photo` (or set `hero.videoSrc` to `/assets/photos/hero-loop.mp4` for a muted looping film hero).
+3. Update the matching `"src"`, `"width"`, `"height"`, and `"alt"` entries in `src/data/siteConfig.json`:
+   - Hero photo: `hero.photo` (or set `hero.videoSrc` to `/assets/photos/hero-loop.mp4` for a muted looping film hero)
    - Story Collage: `storyCollage.items`
    - Masonry Gallery: `gallery.items`
    - Film Posters: `films.items[].posterSrc`
    - Love Stories: `loveStories.items[].coverSrc` and `gallery`
    - Founder Portrait: `about.portrait`
-   - Instagram 6-Tile Strip: `instagramStrip.tiles`
-   - Social Share Image (Open Graph): `seo.ogImage` (`1200x630`)
+   - Social 6-Tile Strip: `instagramStrip.tiles`
+   - Open Graph Share Image: `seo.ogImage` (`1200x630`)
 
 ### 3. Updating Prices, City & Stats
-Search `src/data/siteConfig.json` for `[` to jump straight to every placeholder:
-- `brand.city`, `brand.email`, `seo.siteUrl`, `seo.title`, `seo.description`
-- `stats` (`value`: enter a real integer like `120` to enable the scroll counter; leave `null` while placeholder)
+Update placeholders in `src/data/siteConfig.json`:
+- `brand.name`, `brand.city`, `brand.email`, `brand.whatsappNumberRaw`, `brand.whatsappDisplay`, `brand.instagramHandle`
+- `stats` (`value`: enter a real integer or `null` for `[__]`)
 - `packages.tiers[].startingPrice`, `hours`, `editedPhotos`, `filmOrReel`, `deliveryTime`
-- `testimonials.items` (replace only with real client quotes and set `"isPlaceholder": false`)
+- `testimonials.items` (replace demo slots with verified client quotes and set `"isPlaceholder": false`)
 
 ### 4. Connecting Wedding Films (YouTube / Instagram)
 In `films.items[]` and `loveStories.items[]`, replace `embedUrl` with a valid embed URL:
@@ -78,20 +76,5 @@ In `src/data/siteConfig.json` under `"analytics"`:
 ## Deploying to Vercel or Netlify
 
 1. Push this repository to GitHub/GitLab.
-2. Import into **Vercel** (zero config required) or **Netlify** (`npm run build`).
+2. Import into **Vercel** or **Netlify** (`npm run build`).
 3. Once your domain is connected, update `seo.siteUrl` in `src/data/siteConfig.json` so `sitemap.xml`, `robots.txt`, Open Graph tags, and `LocalBusiness` JSON-LD point to your live URL.
-
----
-
-## Pre-Launch Owner Checklist
-
-- [ ] Supply official logo file (`public/assets/logo/vivek-logo.png` or `.svg`)
-- [ ] Replace `[city]` and `[email@vivekpicturesque.com]`
-- [ ] Confirm service list (`Cinematic Wedding Films`, `Wedding Photography`, `Pre-Wedding Shoots`, `Highlight Reels`)
-- [ ] Replace editorial plate SVGs in `public/assets/photos/` with real WebP/JPG photos
-- [ ] Fill real stats (`couples`, `weddings`, `years`)
-- [ ] Fill real starting prices (`₹[__]`) and exact package deliverables/timelines
-- [ ] Add real YouTube/Instagram film embed URLs
-- [ ] Add real Love Story narratives (`Agrima & Mayank` + 2 more couples)
-- [ ] Replace placeholder testimonials with verified client quotes
-- [ ] Connect Formspree/Web3Forms endpoint, domain (`seo.siteUrl`), and GA4/Plausible ID

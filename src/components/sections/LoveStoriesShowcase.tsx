@@ -134,6 +134,28 @@ export function LoveStoriesShowcase() {
               </Link>
             </article>
           ))}
+
+          {/* Editorial end card ensures generous horizontal scroll travel on wide viewports */}
+          <article className="flex w-[76vw] shrink-0 snap-start flex-col justify-between rounded-sm border border-maroon/20 bg-maroon p-8 text-cream shadow-md sm:w-[360px] lg:w-[400px]">
+            <div>
+              <p className="font-caption text-xs tracking-[0.24em] uppercase text-gold">
+                Your Story Next
+              </p>
+              <h3 className="mt-3 font-serif text-3xl font-normal">
+                Ready to reserve your dates?
+              </h3>
+              <p className="mt-3 font-sans text-sm leading-relaxed text-cream/85">
+                Explore our collections or message us with your wedding dates and venue for availability.
+              </p>
+            </div>
+            <a
+              href="#contact"
+              className="mt-6 inline-flex w-fit items-center gap-2 rounded-full bg-cream px-5 py-2.5 text-xs font-medium tracking-wider uppercase text-maroon transition-colors hover:bg-gold hover:text-ink"
+            >
+              <span>Check Availability</span>
+              <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </a>
+          </article>
         </div>
       </div>
 

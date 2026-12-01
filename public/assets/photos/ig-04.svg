@@ -16,7 +16,7 @@
       <rect x="234" y="293" width="432" height="540" fill="none" stroke="#431119" stroke-width="1.4" opacity="0.25"/>
       <circle cx="450" cy="563" r="135" fill="#B89352" opacity="0.18"/>
     
-  <text x="450" y="545" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="4" fill="#431119" opacity="0.72">@VIVEK_PICTURESQUE</text>
-  <text x="450" y="584" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="32" fill="#1A1412" opacity="0.86">04 · Sangeet Sparks</text>
-  <text x="450" y="1079" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#1A1412" opacity="0.48">Replace with /assets/photos/ig-04.webp</text>
+  <text x="450" y="545" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="4" fill="#431119" opacity="0.72">@DEMO_STUDIO</text>
+  <text x="450" y="584" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="32" fill="#1A1412" opacity="0.86">04 · Evening Sparks</text>
+  <text x="450" y="1079" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#1A1412" opacity="0.48">Demo plate · /assets/photos/ig-04.webp</text>
 </svg>

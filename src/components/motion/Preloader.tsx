@@ -10,7 +10,7 @@ import {
 import gsap from "gsap";
 import { siteConfig } from "@/config/siteConfig";
 
-const STORAGE_KEY = "vp_preloader_seen_v1";
+const STORAGE_KEY = "demo_studio_preloader_seen_v1";
 
 const subscribeNoop = () => () => {};
 
@@ -28,8 +28,8 @@ function getShouldShowClient(): boolean {
 
 /**
  * First-visit-only, max 2s skippable preloader.
- * Renders cleanly above the already-painted hero so first paint is never blocked,
- * draws the handwritten "Vivek" SVG signature, fades in "PICTURESQUE", and lifts the curtain.
+ * Draws an editorial camera-crest & signature stroke SVG, fades in the studio title,
+ * and lifts the curtain to reveal the already-painted hero.
  */
 export function Preloader() {
   const canShow = useSyncExternalStore(
@@ -40,13 +40,17 @@ export function Preloader() {
   const [dismissed, setDismissed] = useState(false);
 
   const overlayRef = useRef<HTMLDivElement>(null);
-  const strokesRef = useRef<SVGPathElement[]>([]);
+  const strokesRef = useRef<SVGGeometryElement[]>([]);
   const subtitleRef = useRef<HTMLParagraphElement>(null);
   const lineRef = useRef<HTMLDivElement>(null);
+  const timelineRef = useRef<gsap.core.Timeline | null>(null);
 
   const visible = canShow && !dismissed;
 
   const dismiss = useCallback(() => {
+    timelineRef.current?.kill();
+    timelineRef.current = null;
+
     try {
       sessionStorage.setItem(STORAGE_KEY, "1");
     } catch {
@@ -71,7 +75,7 @@ export function Preloader() {
     const overlay = overlayRef.current;
     if (!overlay) return;
 
-    const paths = strokesRef.current.filter(Boolean);
+    const elements = strokesRef.current.filter(Boolean);
     const tl = gsap.timeline({
       onComplete: () => {
         try {
@@ -82,14 +86,16 @@ export function Preloader() {
         setDismissed(true);
       },
     });
+    timelineRef.current = tl;
 
-    paths.forEach((path) => {
-      const len = path.getTotalLength();
-      gsap.set(path, { strokeDasharray: len, strokeDashoffset: len });
+    elements.forEach((el) => {
+      const len =
+        typeof el.getTotalLength === "function" ? el.getTotalLength() : 160;
+      gsap.set(el, { strokeDasharray: len, strokeDashoffset: len });
     });
 
     // Total timeline <= 1.85s (well under the 2s cap)
-    tl.to(paths, {
+    tl.to(elements, {
       strokeDashoffset: 0,
       duration: 0.85,
       stagger: 0.08,
@@ -119,6 +125,7 @@ export function Preloader() {
 
     return () => {
       tl.kill();
+      timelineRef.current = null;
     };
   }, [visible]);
 
@@ -128,7 +135,7 @@ export function Preloader() {
     <div
       ref={overlayRef}
       role="status"
-      aria-label="Loading Vivek Picturesque"
+      aria-label={`Loading ${siteConfig.brand.name}`}
       className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-cream text-ink will-change-transform"
     >
       <button
@@ -140,67 +147,64 @@ export function Preloader() {
       </button>
 
       <div className="flex flex-col items-center px-6 text-center">
-        {/* Handwritten calligraphic "Vivek" SVG stroke-draw */}
+        {/* Calligraphic studio crest & aperture stroke-draw */}
         <svg
-          viewBox="0 0 320 110"
-          className="h-20 w-56 text-ink sm:h-24 sm:w-64"
+          viewBox="0 0 280 110"
+          className="h-20 w-52 text-ink sm:h-24 sm:w-60"
           fill="none"
           stroke="currentColor"
-          strokeWidth={2.5}
+          strokeWidth={2}
           strokeLinecap="round"
           strokeLinejoin="round"
           aria-hidden="true"
         >
-          {/* V */}
-          <path
+          {/* Outer camera frame */}
+          <rect
             ref={(el) => {
               if (el) strokesRef.current[0] = el;
             }}
-            d="M36 28 C44 52, 54 78, 62 86 C72 68, 86 40, 98 22"
+            x="92"
+            y="18"
+            width="96"
+            height="64"
+            rx="10"
           />
-          {/* i + dot */}
+          {/* Top viewfinder hump */}
           <path
             ref={(el) => {
               if (el) strokesRef.current[1] = el;
             }}
-            d="M106 54 C104 68, 102 80, 110 82 C116 83, 122 76, 127 68"
+            d="M120 18 L128 8 L152 8 L160 18"
           />
-          <path
+          {/* Aperture lens circle */}
+          <circle
             ref={(el) => {
               if (el) strokesRef.current[2] = el;
             }}
-            d="M111 38 L113 40"
+            cx="140"
+            cy="50"
+            r="19"
           />
-          {/* v */}
+          {/* Inner script-like wave */}
           <path
             ref={(el) => {
               if (el) strokesRef.current[3] = el;
             }}
-            d="M128 54 C134 68, 140 82, 146 82 C154 74, 160 60, 164 52"
+            d="M128 52 C133 42, 140 60, 146 46 C149 41, 152 50, 155 48"
           />
-          {/* e */}
+          {/* Flourish underline */}
           <path
             ref={(el) => {
               if (el) strokesRef.current[4] = el;
             }}
-            d="M168 68 C178 68, 188 60, 184 53 C179 47, 168 54, 168 68 C168 80, 180 84, 192 74"
-          />
-          {/* k */}
-          <path
-            ref={(el) => {
-              if (el) strokesRef.current[5] = el;
-            }}
-            d="M206 24 C202 48, 200 72, 200 84 M202 68 C212 56, 224 48, 228 54 C230 60, 214 66, 208 68 C218 74, 228 84, 244 76"
-          />
-          {/* flourish underline */}
-          <path
-            ref={(el) => {
-              if (el) strokesRef.current[6] = el;
-            }}
             strokeWidth={1.6}
-            d="M78 94 C135 88, 215 88, 268 92"
+            d="M64 95 C115 88, 175 88, 216 93"
           />
         </svg>
+
+        <p className="mt-1 font-script text-3xl text-ink sm:text-4xl">
+          {siteConfig.brand.scriptWord}
+        </p>
 
         <div
           ref={lineRef}
@@ -209,7 +213,7 @@ export function Preloader() {
 
         <p
           ref={subtitleRef}
-          className="font-sans text-xs font-medium tracking-[0.48em] uppercase text-ink opacity-0 sm:text-sm"
+          className="font-sans text-xs font-medium tracking-[0.44em] uppercase text-ink opacity-0 sm:text-sm"
         >
           {siteConfig.brand.capsWord}
         </p>

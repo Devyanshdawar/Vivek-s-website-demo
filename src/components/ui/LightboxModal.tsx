@@ -40,6 +40,7 @@ export function LightboxModal({
 
   useEffect(() => {
     if (!isOpen) return;
+    const prevActive = document.activeElement as HTMLElement | null;
     const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     closeBtnRef.current?.focus();
@@ -54,6 +55,7 @@ export function LightboxModal({
     return () => {
       document.body.style.overflow = prevOverflow;
       window.removeEventListener("keydown", onKeyDown);
+      prevActive?.focus?.();
     };
   }, [isOpen, onClose, goPrev, goNext]);
 

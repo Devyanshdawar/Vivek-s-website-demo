@@ -71,7 +71,7 @@ export function ProcessAndAboutSection() {
         </div>
       </section>
 
-      {/* About Vivek Section */}
+      {/* About Studio Section */}
       <section id="about" className="bg-cream py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
@@ -129,7 +129,7 @@ export function ProcessAndAboutSection() {
           </div>
 
           <SectionCta
-            promptText="Ready to chat with Vivek about your celebration?"
+            promptText="Ready to chat with our team about your celebration?"
             shootType="Consultation Call"
             secondaryLabel="Read FAQs"
             secondaryHref="#faq"

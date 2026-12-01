@@ -35,8 +35,11 @@ export function ContactSection() {
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
   const isEndpointConfigured =
-    contactForm.endpoint.startsWith("https://") &&
-    !contactForm.endpoint.includes("[");
+    contactForm.provider === "web3forms"
+      ? Boolean(contactForm.web3formsAccessKey) &&
+        !contactForm.web3formsAccessKey.includes("[")
+      : contactForm.endpoint.startsWith("https://") &&
+        !contactForm.endpoint.includes("[");
 
   const dynamicWhatsAppHref = buildWhatsAppUrl({
     shootType: form.eventType || "[shoot type]",
@@ -183,13 +186,13 @@ export function ContactSection() {
                   </h3>
                   <p className="mx-auto mt-2 max-w-md font-sans text-sm leading-relaxed text-ink-muted">
                     {isEndpointConfigured
-                      ? "Your enquiry is with Vivek. Expect a personal reply shortly."
+                      ? "Your enquiry has been received. Expect a personal reply shortly."
                       : "Form preview complete (configure your Formspree/Web3Forms key in siteConfig.json to enable email delivery). You can also send these exact details directly on WhatsApp right now:"}
                   </p>
                   <div className="mt-6 flex flex-wrap justify-center gap-3">
                     <a
                       href={buildWhatsAppUrl({
-                        customMessage: `Hi Vivek, I'm ${form.name} (${form.phone}). Enquiring about ${form.eventType} on ${form.date || "[date]"} at ${form.venueCity || "[venue/city]"}. Budget: ${form.budget}. ${form.message}`,
+                        customMessage: `Hi ${brand.name}, I'm ${form.name} (${form.phone}). Enquiring about ${form.eventType} on ${form.date || "[date]"} at ${form.venueCity || "[venue/city]"}. Budget: ${form.budget}. ${form.message}`,
                       })}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -225,7 +228,7 @@ export function ContactSection() {
                         onChange={(e) =>
                           setForm({ ...form, name: e.target.value })
                         }
-                        placeholder="e.g., Riya & Aarav"
+                        placeholder="e.g., Partner A & Partner B"
                         className="mt-1.5 w-full rounded-xs border border-ink/20 bg-white px-3.5 py-2.5 text-sm text-ink placeholder:text-ink-muted/60 focus:border-maroon focus:outline-none"
                       />
                     </div>

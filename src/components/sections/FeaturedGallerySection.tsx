@@ -82,11 +82,10 @@ export function FeaturedGallerySection() {
         <div className="mt-10 columns-1 gap-5 space-y-5 sm:columns-2 lg:columns-3">
           {filteredItems.map((item, idx) => (
             <motion.figure
-              key={item.id}
-              layout="position"
-              initial={{ opacity: 0, y: 16 }}
+              key={`${activeTab}-${item.id}`}
+              initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.35 }}
+              transition={{ duration: 0.3 }}
               className="group break-inside-avoid overflow-hidden rounded-sm bg-cream-card p-2.5 shadow-sm ring-1 ring-ink/10"
             >
               <button
