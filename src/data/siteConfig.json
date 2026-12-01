@@ -1,0 +1,733 @@
+{
+  "brand": {
+    "name": "Vivek Picturesque",
+    "scriptWord": "Vivek",
+    "capsWord": "PICTURESQUE",
+    "tagline": "Illuminating emotions, brightening memories.",
+    "city": "[city]",
+    "country": "India",
+    "instagramHandle": "@vivek_picturesque",
+    "instagramUrl": "https://www.instagram.com/vivek_picturesque/",
+    "whatsappNumberRaw": "918077622679",
+    "whatsappDisplay": "+91 80776 22679",
+    "email": "[email@vivekpicturesque.com]",
+    "logoImageSrc": "/assets/logo/vivek-logo.svg",
+    "useCustomLogoImage": true,
+    "services": [
+      "Cinematic Wedding Films",
+      "Wedding Photography",
+      "Pre-Wedding Shoots",
+      "Highlight Reels"
+    ],
+    "servicesConfirmNote": "[Confirm final service list]"
+  },
+  "seo": {
+    "siteUrl": "https://[your-domain.com]",
+    "title": "Vivek Picturesque | Cinematic Wedding Photographer & Filmmaker in [city]",
+    "description": "Illuminating emotions, brightening memories. Cinematic wedding films, editorial wedding photography, pre-wedding shoots, and highlight reels by Vivek Picturesque in [city] and destination venues.",
+    "keywords": [
+      "cinematic wedding photographer in [city]",
+      "wedding films [city]",
+      "pre-wedding shoot [city]",
+      "candid wedding photography",
+      "Vivek Picturesque"
+    ],
+    "ogImage": "/assets/photos/og-cover.svg"
+  },
+  "analytics": {
+    "ga4MeasurementId": "[G-XXXXXXXXXX]",
+    "plausibleDomain": "[your-domain.com]"
+  },
+  "contactForm": {
+    "provider": "formspree",
+    "endpoint": "https://formspree.io/f/[YOUR_FORMSPREE_ID]",
+    "web3formsAccessKey": "[YOUR_WEB3FORMS_KEY]",
+    "eventTypes": [
+      "Wedding Photography + Film",
+      "Cinematic Wedding Film",
+      "Wedding Photography",
+      "Pre-Wedding Shoot",
+      "Highlight Reels",
+      "Destination Wedding (Custom)"
+    ],
+    "budgetOptions": [
+      "₹[Tier 1 Range]",
+      "₹[Tier 2 Range]",
+      "₹[Tier 3 Range]",
+      "Destination / Custom Quote"
+    ]
+  },
+  "hero": {
+    "eyebrow": "Cinematic Wedding Films & Photography · [city]",
+    "headlineLines": [
+      "Illuminating emotions,",
+      "brightening memories."
+    ],
+    "subcopy": "Quiet glances, unhurried vows, and the warmth between two families—composed on cinema glass and warm film tones.",
+    "primaryCta": "View Our Stories",
+    "secondaryCta": "Check Availability",
+    "photo": {
+      "id": "hero-main",
+      "src": "/assets/photos/hero-01.svg",
+      "alt": "Editorial wedding frame by Vivek Picturesque — golden-hour bridal portrait placeholder",
+      "width": 1600,
+      "height": 1067,
+      "caption": "Framed in warm afternoon light"
+    },
+    "videoSrc": ""
+  },
+  "marquee": {
+    "items": [
+      "Cinematic",
+      "Candid",
+      "Pre-Wedding",
+      "Wedding",
+      "Reels"
+    ]
+  },
+  "stats": [
+    {
+      "id": "couples",
+      "value": null,
+      "placeholderDisplay": "[__]",
+      "suffix": "+",
+      "label": "Couples Celebrated"
+    },
+    {
+      "id": "weddings",
+      "value": null,
+      "placeholderDisplay": "[__]",
+      "suffix": "+",
+      "label": "Weddings & Pre-Weddings"
+    },
+    {
+      "id": "years",
+      "value": null,
+      "placeholderDisplay": "[__]",
+      "suffix": " Yrs",
+      "label": "Filming & Storytelling"
+    }
+  ],
+  "storyCollage": {
+    "eyebrow": "The Story Collage",
+    "heading": "Held like pages from an heirloom album.",
+    "intro": "Every celebration unfolds in small, unscripted chapters—pinned here the way we sequence your memories.",
+    "ctaLabel": "Explore Full Gallery",
+    "items": [
+      {
+        "id": "collage-1",
+        "src": "/assets/photos/collage-01.svg",
+        "alt": "Bridal morning portrait bathed in soft courtyard light — Vivek Picturesque placeholder",
+        "width": 900,
+        "height": 1200,
+        "frameStyle": "polaroid",
+        "captionLines": [
+          "01 · Morning stillness",
+          "Jasmine in the hair, quiet breath before the baraat."
+        ],
+        "rotateDeg": -2.5
+      },
+      {
+        "id": "collage-2",
+        "src": "/assets/photos/collage-02.svg",
+        "alt": "Pre-wedding silhouette at dusk — Vivek Picturesque placeholder",
+        "width": 1200,
+        "height": 900,
+        "frameStyle": "linen",
+        "captionLines": [
+          "02 · The unhurried walk",
+          "Before the guest list arrives, just the two of you."
+        ],
+        "rotateDeg": 1.8
+      },
+      {
+        "id": "collage-3",
+        "src": "/assets/photos/collage-03.svg",
+        "alt": "Jaimala laughter and marigold shower — Vivek Picturesque placeholder",
+        "width": 900,
+        "height": 1125,
+        "frameStyle": "arch",
+        "captionLines": [
+          "03 · Marigold & mirth",
+          "A glance across the varmala that says everything."
+        ],
+        "rotateDeg": -1.2
+      },
+      {
+        "id": "collage-4",
+        "src": "/assets/photos/collage-04.svg",
+        "alt": "Pheras and sacred fire glow — Vivek Picturesque placeholder",
+        "width": 1000,
+        "height": 1000,
+        "frameStyle": "stamp",
+        "captionLines": [
+          "04 · Around the sacred fire",
+          "Warm amber light, folded hands, a promise spoken softly."
+        ],
+        "rotateDeg": 2.2
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "Curated Frames",
+    "heading": "Selected Stills & Reels",
+    "intro": "Tap any frame to open the cinema lightbox, or switch chapters below.",
+    "categories": [
+      "All",
+      "Pre-Wedding",
+      "Wedding",
+      "Portraits",
+      "Reels"
+    ],
+    "items": [
+      {
+        "id": "gal-1",
+        "category": "Wedding",
+        "src": "/assets/photos/gallery-wed-01.svg",
+        "alt": "Wedding mandap frame at sunset in [city] — placeholder",
+        "width": 900,
+        "height": 1200,
+        "caption": "Under the sunset mandap — [Couple Name]",
+        "location": "[Venue / City]"
+      },
+      {
+        "id": "gal-2",
+        "category": "Pre-Wedding",
+        "src": "/assets/photos/gallery-pw-01.svg",
+        "alt": "Pre-wedding heritage steps portrait — placeholder",
+        "width": 900,
+        "height": 1200,
+        "caption": "Sandstone whispers at dawn — Agrima & Mayank",
+        "location": "[Location]"
+      },
+      {
+        "id": "gal-3",
+        "category": "Portraits",
+        "src": "/assets/photos/gallery-por-01.svg",
+        "alt": "Intimate bridal portrait with veil and gold embroidery — placeholder",
+        "width": 900,
+        "height": 1200,
+        "caption": "Velvet maroon & heirloom zari",
+        "location": "[city]"
+      },
+      {
+        "id": "gal-4",
+        "category": "Pre-Wedding",
+        "src": "/assets/photos/gallery-pw-02.svg",
+        "alt": "Wide cinematic pre-wedding frame in open landscape — placeholder",
+        "width": 1200,
+        "height": 850,
+        "caption": "Open skies, golden wind",
+        "location": "[Location]"
+      },
+      {
+        "id": "gal-5",
+        "category": "Wedding",
+        "src": "/assets/photos/gallery-wed-02.svg",
+        "alt": "Haldi celebration candid laughter — placeholder",
+        "width": 1200,
+        "height": 900,
+        "caption": "Turmeric, sunlight & unscripted joy",
+        "location": "[Venue / City]"
+      },
+      {
+        "id": "gal-6",
+        "category": "Reels",
+        "src": "/assets/photos/gallery-reel-01.svg",
+        "alt": "Vertical wedding reel still 9:16 — placeholder",
+        "width": 900,
+        "height": 1600,
+        "caption": "Highlight Reel Cut · 60s Vertical Edit",
+        "location": "@vivek_picturesque"
+      },
+      {
+        "id": "gal-7",
+        "category": "Portraits",
+        "src": "/assets/photos/gallery-por-02.svg",
+        "alt": "Groom getting ready portrait near window light — placeholder",
+        "width": 900,
+        "height": 1125,
+        "caption": "Quiet poise before the procession",
+        "location": "[city]"
+      },
+      {
+        "id": "gal-8",
+        "category": "Wedding",
+        "src": "/assets/photos/gallery-wed-03.svg",
+        "alt": "Evening sangeet first dance under warm fairy lights — placeholder",
+        "width": 900,
+        "height": 1125,
+        "caption": "Sangeet night under amber lights",
+        "location": "[Venue / City]"
+      },
+      {
+        "id": "gal-9",
+        "category": "Reels",
+        "src": "/assets/photos/gallery-reel-02.svg",
+        "alt": "Pre-wedding highlight reel cover still — placeholder",
+        "width": 900,
+        "height": 1600,
+        "caption": "Pre-Wedding Reel · Rhythm & Breath",
+        "location": "@vivek_picturesque"
+      }
+    ]
+  },
+  "films": {
+    "eyebrow": "Motion & Sound",
+    "heading": "Cinematic Wedding Films",
+    "intro": "Cut with natural vows, family laughter, and bespoke sound design. Posters load instantly; embeds activate only when you press play.",
+    "items": [
+      {
+        "id": "film-1",
+        "title": "Agrima & Mayank — The Wedding Film",
+        "couple": "Agrima & Mayank",
+        "location": "[Venue, City]",
+        "duration": "[04:15]",
+        "category": "Wedding Film",
+        "posterSrc": "/assets/photos/film-poster-01.svg",
+        "posterAlt": "Film poster for Agrima & Mayank — Vivek Picturesque placeholder",
+        "embedType": "placeholder",
+        "embedUrl": "[YOUTUBE_OR_INSTAGRAM_EMBED_URL_1]",
+        "note": "Paste your YouTube embed URL (https://www.youtube.com/embed/VIDEO_ID) or Instagram reel embed URL in siteConfig.json."
+      },
+      {
+        "id": "film-2",
+        "title": "[Couple Name 2] — Pre-Wedding Teaser",
+        "couple": "[Couple Name 2]",
+        "location": "[Location, City]",
+        "duration": "[02:30]",
+        "category": "Pre-Wedding Film",
+        "posterSrc": "/assets/photos/film-poster-02.svg",
+        "posterAlt": "Film poster for Couple 2 pre-wedding teaser — placeholder",
+        "embedType": "placeholder",
+        "embedUrl": "[YOUTUBE_OR_INSTAGRAM_EMBED_URL_2]",
+        "note": "Paste your YouTube or Instagram embed URL in siteConfig.json."
+      },
+      {
+        "id": "film-3",
+        "title": "[Couple Name 3] — Two-Day Celebration",
+        "couple": "[Couple Name 3]",
+        "location": "[Destination / City]",
+        "duration": "[05:40]",
+        "category": "Highlight Film",
+        "posterSrc": "/assets/photos/film-poster-03.svg",
+        "posterAlt": "Film poster for Couple 3 celebration — placeholder",
+        "embedType": "placeholder",
+        "embedUrl": "[YOUTUBE_OR_INSTAGRAM_EMBED_URL_3]",
+        "note": "Paste your YouTube or Instagram embed URL in siteConfig.json."
+      }
+    ]
+  },
+  "loveStories": {
+    "eyebrow": "Full Case Studies",
+    "heading": "Love Stories",
+    "intro": "Scroll through our featured multi-day stories—or open any couple's chapter for the full gallery, story notes, and film.",
+    "items": [
+      {
+        "slug": "agrima-and-mayank",
+        "title": "Agrima & Mayank",
+        "subtitle": "Warm sandstone mornings, marigold courtyards, and unhurried vows.",
+        "date": "[Season / Year]",
+        "location": "[Venue, City]",
+        "services": [
+          "Wedding Photography",
+          "Cinematic Wedding Film",
+          "Highlight Reels"
+        ],
+        "coverSrc": "/assets/photos/story-agrima-mayank-cover.svg",
+        "coverAlt": "Agrima and Mayank wedding story cover — placeholder",
+        "excerpt": "An intimate celebration stitched together by handwritten notes, afternoon chai with grandparents, and a twilight jaimala.",
+        "poeticQuote": "“Where the noise faded into warm lantern light, they simply looked at each other and exhaled.”",
+        "storyParagraphs": [
+          "[Replace with 2–3 authentic paragraphs about Agrima & Mayank's celebration: how they met, the light on their wedding morning, and the mood of the ceremony.]",
+          "From quiet preparations in a sunlit room to the rush of rose petals during the pheras, every frame was composed to feel tactile and unhurried—warm creams, deep maroon silk, and genuine laughter."
+        ],
+        "filmPosterSrc": "/assets/photos/film-poster-01.svg",
+        "filmEmbedUrl": "[YOUTUBE_OR_INSTAGRAM_EMBED_URL_1]",
+        "gallery": [
+          {
+            "id": "am-1",
+            "src": "/assets/photos/story-agrima-mayank-01.svg",
+            "alt": "Agrima & Mayank morning portrait — placeholder",
+            "width": 900,
+            "height": 1200,
+            "caption": "Morning calm before the festivities"
+          },
+          {
+            "id": "am-2",
+            "src": "/assets/photos/story-agrima-mayank-02.svg",
+            "alt": "Agrima & Mayank haldi laughter — placeholder",
+            "width": 1200,
+            "height": 850,
+            "caption": "Courtyard laughter in morning sun"
+          },
+          {
+            "id": "am-3",
+            "src": "/assets/photos/story-agrima-mayank-03.svg",
+            "alt": "Agrima & Mayank varmala exchange — placeholder",
+            "width": 900,
+            "height": 1125,
+            "caption": "Dusk garlands and applause"
+          },
+          {
+            "id": "am-4",
+            "src": "/assets/photos/story-agrima-mayank-04.svg",
+            "alt": "Agrima & Mayank sacred fire portrait — placeholder",
+            "width": 1200,
+            "height": 900,
+            "caption": "Pheras beneath the canopy"
+          }
+        ]
+      },
+      {
+        "slug": "couple-story-two",
+        "title": "[Couple Name 2]",
+        "subtitle": "[A poetic one-line memory from their pre-wedding or wedding day.]",
+        "date": "[Month / Year]",
+        "location": "[Venue, City]",
+        "services": [
+          "Pre-Wedding Shoot",
+          "Wedding Photography"
+        ],
+        "coverSrc": "/assets/photos/story-couple-2-cover.svg",
+        "coverAlt": "Couple 2 wedding story cover — placeholder",
+        "excerpt": "[Short 2-line summary describing the palette, setting, and emotional heartbeat of this celebration.]",
+        "poeticQuote": "“[Replace with a short line from their story or vows.]”",
+        "storyParagraphs": [
+          "[Replace with the story of Couple 2—location details, wardrobe tones, and candid moments that defined the day.]"
+        ],
+        "filmPosterSrc": "/assets/photos/film-poster-02.svg",
+        "filmEmbedUrl": "[YOUTUBE_OR_INSTAGRAM_EMBED_URL_2]",
+        "gallery": [
+          {
+            "id": "c2-1",
+            "src": "/assets/photos/story-couple-2-01.svg",
+            "alt": "Couple 2 frame 1 — placeholder",
+            "width": 900,
+            "height": 1200,
+            "caption": "[Caption 1]"
+          },
+          {
+            "id": "c2-2",
+            "src": "/assets/photos/story-couple-2-02.svg",
+            "alt": "Couple 2 frame 2 — placeholder",
+            "width": 1200,
+            "height": 900,
+            "caption": "[Caption 2]"
+          },
+          {
+            "id": "c2-3",
+            "src": "/assets/photos/story-couple-2-03.svg",
+            "alt": "Couple 2 frame 3 — placeholder",
+            "width": 900,
+            "height": 1125,
+            "caption": "[Caption 3]"
+          }
+        ]
+      },
+      {
+        "slug": "couple-story-three",
+        "title": "[Couple Name 3]",
+        "subtitle": "[Intimate hillside celebration wrapped in mist and candlelight.]",
+        "date": "[Month / Year]",
+        "location": "[Destination / City]",
+        "services": [
+          "Cinematic Wedding Films",
+          "Wedding Photography",
+          "Highlight Reels"
+        ],
+        "coverSrc": "/assets/photos/story-couple-3-cover.svg",
+        "coverAlt": "Couple 3 destination wedding cover — placeholder",
+        "excerpt": "[Short editorial summary for Couple 3—ideal for destination wedding SEO and shareable links.]",
+        "poeticQuote": "“[Replace with a real quote or caption from this wedding.]”",
+        "storyParagraphs": [
+          "[Replace with the story of Couple 3—how the venue and light shaped the film and photographs.]"
+        ],
+        "filmPosterSrc": "/assets/photos/film-poster-03.svg",
+        "filmEmbedUrl": "[YOUTUBE_OR_INSTAGRAM_EMBED_URL_3]",
+        "gallery": [
+          {
+            "id": "c3-1",
+            "src": "/assets/photos/story-couple-3-01.svg",
+            "alt": "Couple 3 frame 1 — placeholder",
+            "width": 900,
+            "height": 1200,
+            "caption": "[Caption 1]"
+          },
+          {
+            "id": "c3-2",
+            "src": "/assets/photos/story-couple-3-02.svg",
+            "alt": "Couple 3 frame 2 — placeholder",
+            "width": 1200,
+            "height": 900,
+            "caption": "[Caption 2]"
+          },
+          {
+            "id": "c3-3",
+            "src": "/assets/photos/story-couple-3-03.svg",
+            "alt": "Couple 3 frame 3 — placeholder",
+            "width": 900,
+            "height": 1125,
+            "caption": "[Caption 3]"
+          }
+        ]
+      }
+    ]
+  },
+  "packages": {
+    "eyebrow": "Investment",
+    "heading": "Collections & Experiences",
+    "intro": "Thoughtfully structured collections for intimate gatherings and multi-day weddings. Every package can be tailored to your rituals and timeline.",
+    "tiers": [
+      {
+        "id": "tier-intimate",
+        "name": "Intimate Story",
+        "tagline": "For pre-weddings, court weddings, or single-event celebrations.",
+        "startingPrice": "Starting at ₹[__]",
+        "featured": false,
+        "hours": "[6–8 Hours] coverage",
+        "editedPhotos": "[300+] color-graded photographs",
+        "filmOrReel": "[1 Highlight Reel (60–90s)]",
+        "deliveryTime": "[3–4 Weeks] online gallery delivery",
+        "highlights": [
+          "1 Lead Photographer + 1 Cinematographer [confirm crew]",
+          "Private curated online gallery for family sharing",
+          "Pre-shoot wardrobe & light-timing guide"
+        ],
+        "addOns": [
+          "Extra coverage hour",
+          "Fine-art linen photo book",
+          "Drone aerials (venue permitting)"
+        ],
+        "whatsappNote": "Intimate Story Package"
+      },
+      {
+        "id": "tier-signature",
+        "name": "The Signature Wedding",
+        "tagline": "Our most requested two-day photography & cinema pairing.",
+        "startingPrice": "Starting at ₹[__]",
+        "featured": true,
+        "hours": "[2 Full Days / Up to 16 Hours]",
+        "editedPhotos": "[700+] curated & color-graded stills",
+        "filmOrReel": "[4–6 min Cinematic Wedding Film + 2 Reels]",
+        "deliveryTime": "[4–6 Weeks] full gallery & film delivery",
+        "highlights": [
+          "Candid & traditional coverage across Haldi, Sangeet & Wedding",
+          "Sneak-peek preview set within [48–72 hours]",
+          "Handcrafted heirloom album [optional / confirm]",
+          "Dedicated story consultation before the wedding"
+        ],
+        "addOns": [
+          "Pre-wedding story shoot",
+          "Same-day edit / next-day reel",
+          "Parent duplicate albums"
+        ],
+        "whatsappNote": "Signature Wedding Package"
+      },
+      {
+        "id": "tier-royal",
+        "name": "Grand Multi-Day Chronicle",
+        "tagline": "Complete coverage across every ritual, welcome dinner, and reception.",
+        "startingPrice": "Starting at ₹[__]",
+        "featured": false,
+        "hours": "[3+ Days / Full Celebration]",
+        "editedPhotos": "[1,200+] editorial & documentary stills",
+        "filmOrReel": "[8–12 min Feature Wedding Film + Teaser + 3 Reels]",
+        "deliveryTime": "[6–8 Weeks] archival keepsake box & digital vault",
+        "highlights": [
+          "Full multi-camera cinema & photography team",
+          "Complimentary [Pre-Wedding Shoot / Save-the-Date Reel]",
+          "Archival keepsake box + bespoke fine-art album",
+          "Priority sneak-peek edits for Instagram & family"
+        ],
+        "addOns": [
+          "Super-8 / vintage film roll add-on",
+          "Extra day of post-wedding brunch",
+          "Live portrait booth"
+        ],
+        "whatsappNote": "Grand Multi-Day Chronicle Package"
+      }
+    ],
+    "destinationCard": {
+      "eyebrow": "Beyond [city]",
+      "title": "Destination Weddings & Bespoke Quotes",
+      "description": "Planning a palace wedding in Udaipur, a hillside ceremony, or an intimate coastal gathering? Tell us your dates and venues and we will build a tailored crew and travel proposal within 24 hours.",
+      "inclusions": [
+        "Custom multi-day crew sizing",
+        "Transparent travel & stay breakdown",
+        "Pre-wedding scouting call"
+      ],
+      "ctaLabel": "Request Custom Quote on WhatsApp"
+    }
+  },
+  "process": {
+    "eyebrow": "How We Work",
+    "heading": "From first hello to final frame.",
+    "intro": "Simple, calm, and transparent—so you stay present with the people you love.",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Enquire",
+        "description": "Message us on WhatsApp or via the form with your dates, city, and rituals. We reply promptly with availability.",
+        "icon": "rings"
+      },
+      {
+        "step": "02",
+        "title": "Consultation",
+        "description": "We hop on a warm video or coffee call to understand your family dynamics, lighting schedule, and visual tastes.",
+        "icon": "tea"
+      },
+      {
+        "step": "03",
+        "title": "Shoot",
+        "description": "Quietly blending into the background—guiding portraits gently when needed, never staging forced smiles.",
+        "icon": "camera"
+      },
+      {
+        "step": "04",
+        "title": "Delivery",
+        "description": "Receive sneak peeks within days, followed by your color-graded gallery, cinematic film, and keepsake album.",
+        "icon": "film"
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "Meet the Storyteller",
+    "heading": "Behind the lens at Vivek Picturesque.",
+    "name": "Vivek [Last Name]",
+    "role": "Founder, Lead Photographer & Filmmaker",
+    "portrait": {
+      "id": "vivek-portrait",
+      "src": "/assets/photos/vivek-portrait.svg",
+      "alt": "Portrait of Vivek, founder of Vivek Picturesque — placeholder",
+      "width": 900,
+      "height": 1125,
+      "caption": "Based in [city] · Available across India & worldwide"
+    },
+    "paragraphs": [
+      "I started Vivek Picturesque out of a quiet obsession with how light settles on familiar faces during big family milestones—a mother adjusting a veil, two friends laughing in the corner, or the hush right before pheras begin.",
+      "[Replace with Vivek's personal origin story: how you began filming/photographing, your background, and what draws you to Indian weddings and intimate couple stories.]",
+      "With [__] years behind the camera, our promise remains simple: warm, honest frames and unhurried cinema that still feels true decades from now."
+    ],
+    "signatureQuote": "“Illuminating emotions, brightening memories — one honest frame at a time.”",
+    "experienceNote": "[__] Years Experience · Based in [city]"
+  },
+  "testimonials": {
+    "eyebrow": "Kind Words",
+    "heading": "Notes from our couples.",
+    "note": "Placeholder slots below — replace only with verified words from real couples.",
+    "items": [
+      {
+        "id": "test-1",
+        "couple": "[Couple Name 1 — Placeholder]",
+        "eventType": "[Wedding Photography & Film]",
+        "location": "[City]",
+        "quote": "[Placeholder: Add real client quote once received. Do not publish invented testimonials.]",
+        "isPlaceholder": true
+      },
+      {
+        "id": "test-2",
+        "couple": "[Couple Name 2 — Placeholder]",
+        "eventType": "[Pre-Wedding + Wedding]",
+        "location": "[City]",
+        "quote": "[Placeholder: Add real client quote once received via WhatsApp or Google Reviews.]",
+        "isPlaceholder": true
+      },
+      {
+        "id": "test-3",
+        "couple": "[Couple Name 3 — Placeholder]",
+        "eventType": "[Cinematic Wedding Film]",
+        "location": "[City]",
+        "quote": "[Placeholder: Add real client quote once received.]",
+        "isPlaceholder": true
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Good to Know",
+    "heading": "Frequently Asked Questions",
+    "items": [
+      {
+        "id": "faq-advance",
+        "question": "How do we block our wedding dates and what is the advance payment?",
+        "answer": "Dates are reserved on a first-come basis with a [30% / 50% — confirm] booking advance and a signed digital agreement. The remaining balance is split around the event week and final delivery [confirm exact payment schedule]."
+      },
+      {
+        "id": "faq-travel",
+        "question": "Do you travel outside [city] and how are travel charges handled?",
+        "answer": "Yes—we love destination and outstation weddings across India and abroad. For events outside [city], flights/train travel and clean accommodation for the crew are arranged or billed at actuals."
+      },
+      {
+        "id": "faq-delivery",
+        "question": "When do we receive sneak peeks, the full gallery, and our wedding film?",
+        "answer": "You will receive [25–40] curated sneak-peek photographs within [48–72 hours]. The complete color-graded gallery is delivered in [4–6 weeks], and your cinematic wedding film in [6–8 weeks] [confirm timelines]."
+      },
+      {
+        "id": "faq-raw",
+        "question": "Do you provide raw / unedited photos or raw video footage?",
+        "answer": "We deliver every usable, culled photograph fully color-graded in our signature warm editorial tone rather than unedited RAW files, because color and pacing are half the craft. Raw footage archival can be discussed as an add-on [confirm policy]."
+      },
+      {
+        "id": "faq-cancellation",
+        "question": "What is your rescheduling or cancellation policy?",
+        "answer": "If your wedding date shifts due to unforeseen circumstances, your advance can be transferred to a new available date within [12 months] at no extra fee. Booking advances are otherwise non-refundable once dates are blocked [confirm terms]."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Reserve Your Dates",
+    "heading": "Tell us what you are planning.",
+    "intro": "Most couples hear back within a few hours. Prefer chatting directly? Tap WhatsApp and your details are pre-filled.",
+    "whatsappDefaultPrefill": "Hi Vivek, I saw your work and want to enquire about a [shoot type] on [date]."
+  },
+  "instagramStrip": {
+    "eyebrow": "From the Journal",
+    "heading": "Recently on Instagram",
+    "handle": "@vivek_picturesque",
+    "ctaLabel": "Follow @vivek_picturesque",
+    "tiles": [
+      {
+        "id": "ig-1",
+        "src": "/assets/photos/ig-01.svg",
+        "alt": "Instagram highlight 1 — Vivek Picturesque placeholder",
+        "caption": "Morning light & silk folds",
+        "href": "https://www.instagram.com/vivek_picturesque/"
+      },
+      {
+        "id": "ig-2",
+        "src": "/assets/photos/ig-02.svg",
+        "alt": "Instagram highlight 2 — Vivek Picturesque placeholder",
+        "caption": "Quiet hands before pheras",
+        "href": "https://www.instagram.com/vivek_picturesque/"
+      },
+      {
+        "id": "ig-3",
+        "src": "/assets/photos/ig-03.svg",
+        "alt": "Instagram highlight 3 — Vivek Picturesque placeholder",
+        "caption": "Pre-wedding dusk in [city]",
+        "href": "https://www.instagram.com/vivek_picturesque/"
+      },
+      {
+        "id": "ig-4",
+        "src": "/assets/photos/ig-04.svg",
+        "alt": "Instagram highlight 4 — Vivek Picturesque placeholder",
+        "caption": "Sangeet sparks & laughter",
+        "href": "https://www.instagram.com/vivek_picturesque/"
+      },
+      {
+        "id": "ig-5",
+        "src": "/assets/photos/ig-05.svg",
+        "alt": "Instagram highlight 5 — Vivek Picturesque placeholder",
+        "caption": "60s Reel · Agrima & Mayank",
+        "href": "https://www.instagram.com/vivek_picturesque/"
+      },
+      {
+        "id": "ig-6",
+        "src": "/assets/photos/ig-06.svg",
+        "alt": "Instagram highlight 6 — Vivek Picturesque placeholder",
+        "caption": "Heirloom album spreads",
+        "href": "https://www.instagram.com/vivek_picturesque/"
+      }
+    ]
+  }
+}

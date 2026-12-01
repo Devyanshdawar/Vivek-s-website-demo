@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #F6EFE6;
+  --color-cream-deep: #EFE5D8;
+  --color-cream-card: #FAF5EE;
+  --color-maroon: #5B1A24;
+  --color-maroon-dark: #431119;
+  --color-forest: #1F3B2C;
+  --color-gold: #B89352;
+  --color-ink: #1A1412;
+  --color-ink-muted: #524742;
+
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-caption: var(--font-courier), ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-script: var(--font-alex), cursive;
+}
+
+:root {
+  --bg-cream: #F6EFE6;
+  --text-ink: #1A1412;
+}
+
+html {
+  background-color: #F6EFE6;
+  color: #1A1412;
+  scroll-behavior: auto;
+}
+
+body {
+  background-color: #F6EFE6;
+  color: #1A1412;
+  font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Editorial selection highlight */
+::selection {
+  background-color: #5B1A24;
+  color: #F6EFE6;
+}
+
+/* Subtle film grain overlay using pure SVG data URI (no network request) */
+.film-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+}
+
+/* Warm cinema light-leak radial glow */
+.light-leak {
+  background:
+    radial-gradient(ellipse 55% 45% at 15% 20%, rgba(184, 147, 82, 0.24), transparent 70%),
+    radial-gradient(ellipse 50% 50% at 88% 78%, rgba(91, 26, 36, 0.22), transparent 72%);
+}
+
+/* Slow Ken Burns on hero visual (transform only, GPU composited) */
+@keyframes vp-ken-burns {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.075) translate3d(-1.2%, -0.8%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+.animate-ken-burns {
+  animation: vp-ken-burns 22s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Marquee continuous scroll (transform only) */
+@keyframes vp-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: vp-marquee 34s linear infinite;
+  will-change: transform;
+}
+
+.marquee-wrapper:hover .animate-marquee,
+.marquee-wrapper:focus-within .animate-marquee {
+  animation-play-state: paused;
+}
+
+/* Accessible focus outlines */
+:focus-visible {
+  outline: 2px solid #5B1A24;
+  outline-offset: 3px;
+}
+
+/* Reduced motion static fallbacks */
+@media (prefers-reduced-motion: reduce) {
+  .animate-ken-burns,
+  .animate-marquee {
+    animation: none !important;
+    transform: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+  }
+}

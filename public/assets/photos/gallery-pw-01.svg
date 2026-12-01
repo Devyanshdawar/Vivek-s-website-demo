@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F3E9DC"/>
+      <stop offset="100%" stop-color="#DFC5BE"/>
+    </linearGradient>
+    <radialGradient id="leak" cx="0.2" cy="0.18" r="0.7">
+      <stop offset="0%" stop-color="#FFF8EE" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFF8EE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <rect width="900" height="1200" fill="url(#leak)"/>
+  <rect x="24" y="24" width="852" height="1152" fill="none" stroke="#5B1A24" stroke-width="1" opacity="0.20"/>
+  
+      <ellipse cx="450" cy="600" rx="198" ry="270" fill="none" stroke="#5B1A24" stroke-width="1.5" opacity="0.25"/>
+      <path d="M450 402 Q495 600 450 798" fill="none" stroke="#1F3B2C" stroke-width="1.4" opacity="0.45"/>
+      <path d="M450 402 Q405 600 450 798" fill="none" stroke="#5B1A24" stroke-width="1.4" opacity="0.28"/>
+    
+  <text x="450" y="582" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="4" fill="#5B1A24" opacity="0.72">PRE-WEDDING · 01</text>
+  <text x="450" y="621" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="32" fill="#1A1412" opacity="0.86">Heritage Sandstone Dawn</text>
+  <text x="450" y="1154" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#1A1412" opacity="0.48">Replace with /assets/photos/gallery-pw-01.webp</text>
+</svg>
